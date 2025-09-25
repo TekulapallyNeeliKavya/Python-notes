@@ -1,0 +1,5 @@
+num = int(input("Ente a number:"))
+if num == 0:
+    print(f"\n{num} is an even number.")
+else:
+    print(f"\n{num} is an odd number.")

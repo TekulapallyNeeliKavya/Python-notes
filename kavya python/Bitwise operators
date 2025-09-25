@@ -1,0 +1,17 @@
+num1 = int(input("Enter first number:"))
+num2 = int(input("Enter second number:"))
+
+ #Bitwise AND.
+bitwise_and = num1&num2
+
+#Bitwise OR.
+bitwise_or = num1|num2
+
+#Bittwise XOR.
+bitwise_xor = num1^num,2
+
+#Bitwise NOT.
+bitwise_not_num1 = ~num1
+bitwise_not_num2 = ~num2
+
+
