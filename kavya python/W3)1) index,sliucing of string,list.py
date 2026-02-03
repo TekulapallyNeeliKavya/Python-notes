@@ -1,0 +1,13 @@
+#W3)1)
+a = [1,3,5.7,"hello","food"]
+print(a)
+print(a[2])
+print(a[1:4])
+a.insert(4,"mrcet")
+print(a)
+a.remove("food")
+print(a)
+a.append("cse")
+print(a)
+print(a.pop())
+print(a.clear())
